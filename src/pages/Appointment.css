@@ -1,0 +1,53 @@
+.appointment-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background-color: #f5f5f5;
+  padding: 20px;
+}
+
+.appointment-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+  width: 450px;
+  text-align: center;
+}
+
+.appointment-card h1 {
+  color: #2d6a4f;
+  margin-bottom: 5px;
+}
+
+.appointment-card p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.appointment-card input,
+.appointment-card select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.appointment-card button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2d6a4f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.appointment-card button:hover {
+  background-color: #1b4332;
+}
